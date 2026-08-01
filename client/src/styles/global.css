@@ -1,0 +1,10 @@
+@import "./variables.css";
+@import "./reset.css";
+@import "./typography.css";
+@import "./utilities.css";
+@import "./responsive.css";
+
+body{
+    background:var(--bg-primary);
+    color:var(--text-primary);
+}
